@@ -1,9 +1,5 @@
 # Jekyll Project Wiki Sidebar
 
-This sidebar provides quick navigation through the various sections of the Jekyll Project Wiki, helping you to easily access the information you need.
-
----
-
 ## **Home**
 
 - [**Wiki Home**](Home.md)
