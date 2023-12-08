@@ -1,0 +1,52 @@
+.. _Jekyll Project Wiki Footer:
+
+Jekyll Project Wiki Footer
+==========================
+
+This footer provides additional information and quick links for the Jekyll Project Wiki, ensuring easy access to key resources and maintaining connectivity with the project community.
+
+Quick Links:
+------------
+
+- `Home <home.md>`_
+- `Getting Started <getting-started.md>`_
+- `Contribution Guidelines <contributing.md>`_
+- `FAQ <faq.md>`_
+- `Troubleshooting <troubleshooting.md>`_
+- `Contact Information <contact.md>`_
+
+Stay Connected:
+---------------
+
+- `GitHub Repository <github-repo-link.md>`_
+- `Community Forum <community-forum-link.md>`_
+- `Twitter <twitter-link.md>`_
+- `LinkedIn <linkedin-link.md>`_
+
+Project Resources:
+------------------
+
+- `Documentation <documentation-link.md>`_
+- `API Reference <api-reference-link.md>`_
+- `Tutorials <tutorials-link.md>`_
+- `Case Studies <case-studies-link.md>`_
+
+Legal:
+------
+
+- `Privacy Policy <privacy-policy.md>`_
+- `Terms of Use <terms-of-use.md>`_
+- `License <License>`_
+
+Support:
+--------
+
+- `Report an Issue <report-issue.md>`_
+- `Request Features <request-features.md>`_
+- `Donate <donate-link.md>`_
+
+.. note::
+
+   This footer should be included at the bottom of every page of the wiki to provide consistent navigation and information access across the site.
+
+© 2023 Jekyll Project. All rights reserved.
